@@ -49,3 +49,6 @@ chroma/
 
 # OS / misc
 Thumbs.db
+
+# Ignore project data directory
+data/
